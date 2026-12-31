@@ -535,6 +535,13 @@
       background-position: center;
     }
 
+    .lightbox-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     .lightbox-caption {
       font-family: 'Caveat', cursive;
       font-size: 28px;
@@ -577,6 +584,24 @@
       margin-bottom: 16px;
     }
 
+    .album-art::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(29, 4, 9, 0.15) 0%, rgba(29, 4, 9, 0.55) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .album-art-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     .play-overlay {
       width: 62px;
       height: 62px;
@@ -604,6 +629,7 @@
       height: 22px;
       opacity: 0;
       transition: opacity 0.3s ease;
+      z-index: 2;
     }
 
     .song-card.is-playing .eq-bars { opacity: 1; }
@@ -817,6 +843,14 @@
       padding: 14px;
       background-size: cover;
       background-position: center;
+    }
+
+    .vf-slide::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, 0.55) 100%);
+      pointer-events: none;
     }
 
     .vf-slide.active { opacity: 1; }
@@ -1131,24 +1165,23 @@
       <h1 class="heading">Our most <em>precious</em> moments</h1>
 
       <div class="polaroid-collage">
-        <!-- Paste direct image URLs (e.g. https://i.ibb.co/.../photo.jpg) in src="" -->
-        <div class="polaroid" onclick="openLightbox('Our first date', 'Coffee turned into three hours of laughing.', 'linear-gradient(135deg,#ff9a9e,#6d1023)', 'YOUR_DIRECT_IMAGE_URL_1')">
-          <div class="polaroid-photo" style="background:linear-gradient(135deg,#ff9a9e,#6d1023);">
-            <img src="YOUR_DIRECT_IMAGE_URL_1" alt="Our first date" onerror="this.style.display='none'">
+        <div class="polaroid" onclick="openLightbox('Our first date', 'Coffee turned into three hours of laughing.', 'https://i.postimg.cc/Vk4cSkgD/04276a8f-83d7-477d-a580-f77289fbc59b.jpg')">
+          <div class="polaroid-photo">
+            <img src="https://i.postimg.cc/Vk4cSkgD/04276a8f-83d7-477d-a580-f77289fbc59b.jpg" alt="Our first date" />
           </div>
           <div class="polaroid-caption">Our first date</div>
         </div>
 
-        <div class="polaroid" onclick="openLightbox('The first kiss', 'Right when the streetlights flickered on.', 'linear-gradient(135deg,#f6d365,#8b162d)', 'YOUR_DIRECT_IMAGE_URL_2')">
-          <div class="polaroid-photo" style="background:linear-gradient(135deg,#f6d365,#8b162d);">
-            <img src="YOUR_DIRECT_IMAGE_URL_2" alt="The first kiss" onerror="this.style.display='none'">
+        <div class="polaroid" onclick="openLightbox('The first kiss', 'Right when the streetlights flickered on.', 'https://i.postimg.cc/5NBJV3C4/IMG-0005.png')">
+          <div class="polaroid-photo">
+            <img src="https://i.postimg.cc/5NBJV3C4/IMG-0005.png" alt="The first kiss" />
           </div>
           <div class="polaroid-caption">The first kiss</div>
         </div>
 
-        <div class="polaroid" onclick="openLightbox('Lazy Sunday, just us', 'Rain outside, warm mugs, nowhere else to be.', 'linear-gradient(135deg,#a18cd1,#4e0d1a)', 'YOUR_DIRECT_IMAGE_URL_3')">
-          <div class="polaroid-photo" style="background:linear-gradient(135deg,#a18cd1,#4e0d1a);">
-            <img src="YOUR_DIRECT_IMAGE_URL_3" alt="Lazy Sunday, just us" onerror="this.style.display='none'">
+        <div class="polaroid" onclick="openLightbox('Lazy Sunday, just us', 'Rain outside, warm mugs, nowhere else to be.', 'https://i.postimg.cc/XvzS81T9/IMG-0557.png')">
+          <div class="polaroid-photo">
+            <img src="https://i.postimg.cc/XvzS81T9/IMG-0557.png" alt="Lazy Sunday, just us" />
           </div>
           <div class="polaroid-caption">Lazy Sunday, just us</div>
         </div>
@@ -1168,6 +1201,7 @@
 
       <div class="song-card" id="songCard">
         <div class="album-art" id="playToggle">
+          <img class="album-art-img" src="https://i.postimg.cc/zB4NJ27K/IMG-0788.jpg" alt="Maula Mere Maula cover" />
           <div class="play-overlay">
             <svg id="playIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
               <path d="M8 5v14l11-7z"/>
@@ -1250,14 +1284,23 @@
 
         <div class="viewfinder" id="viewfinder">
           <div class="vf-flash" id="vfFlash"></div>
-          <div class="vf-slide active" style="background-image:url('YOUR_DIRECT_IMAGE_URL_1'), linear-gradient(160deg,#ff8fa3,#4e0d1a);">
+          <div class="vf-slide active" style="background-image:url('https://i.postimg.cc/6pzN7pcj/IMG-1259.jpg');">
             <span class="vf-caption">Sunset drives &amp; loud playlists</span>
           </div>
-          <div class="vf-slide" style="background-image:url('YOUR_DIRECT_IMAGE_URL_2'), linear-gradient(160deg,#e6c68b,#6d1023);">
+          <div class="vf-slide" style="background-image:url('https://i.postimg.cc/yYHqvZbC/IMG-1586.png');">
             <span class="vf-caption">Laughing until our stomachs hurt</span>
           </div>
-          <div class="vf-slide" style="background-image:url('YOUR_DIRECT_IMAGE_URL_3'), linear-gradient(160deg,#b5838d,#2b060d);">
+          <div class="vf-slide" style="background-image:url('https://i.postimg.cc/8zwVFz4R/IMG-2156.png');">
             <span class="vf-caption">Every quiet second with you</span>
+          </div>
+          <div class="vf-slide" style="background-image:url('https://i.postimg.cc/N0fBbHLy/IMG-2361.jpg');">
+            <span class="vf-caption">Golden hour on your camera roll</span>
+          </div>
+          <div class="vf-slide" style="background-image:url('https://i.postimg.cc/Qdj3xTQc/IMG-9325.png');">
+            <span class="vf-caption">Favorites I keep coming back to</span>
+          </div>
+          <div class="vf-slide" style="background-image:url('https://i.postimg.cc/Vk4cSkgD/04276a8f-83d7-477d-a580-f77289fbc59b.jpg');">
+            <span class="vf-caption">Where 2026 really started</span>
           </div>
         </div>
 
@@ -1370,7 +1413,9 @@
   <!-- Lightbox Modal for Polaroids -->
   <div class="lightbox" id="lightbox" onclick="closeLightbox()">
     <div class="lightbox-card" onclick="event.stopPropagation()">
-      <div class="lightbox-photo" id="lbPhoto"></div>
+      <div class="lightbox-photo" id="lbPhoto">
+        <img id="lbImg" src="" alt="" />
+      </div>
       <div class="lightbox-caption" id="lbCaption"></div>
       <div class="lightbox-note" id="lbNote"></div>
     </div>
@@ -1511,11 +1556,10 @@
     /* =========================================
        POLAROID LIGHTBOX
        ========================================= */
-    function openLightbox(caption, note, bg, imgUrl) {
-      const lbPhoto = document.getElementById('lbPhoto');
-      lbPhoto.style.backgroundImage = imgUrl && !imgUrl.startsWith('YOUR_DIRECT')
-        ? `url('${imgUrl}'), ${bg}`
-        : bg;
+    function openLightbox(caption, note, imgUrl) {
+      const lbImg = document.getElementById('lbImg');
+      lbImg.src = imgUrl;
+      lbImg.alt = caption;
       document.getElementById('lbCaption').textContent = caption;
       document.getElementById('lbNote').textContent = note;
       document.getElementById('lightbox').classList.add('open');
