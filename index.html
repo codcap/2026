@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>our 2026 recap</title>
+  <title>our 2026 recap — Gourav &amp; Himanshi</title>
 
   <!-- Google Fonts: Playfair Display, Inter, Caveat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,7 +43,6 @@
       user-select: none;
     }
 
-    /* Background Ambient Canvas */
     #particles {
       position: fixed;
       inset: 0;
@@ -53,7 +52,6 @@
       z-index: 0;
     }
 
-    /* Subtle Vignette */
     .vignette {
       position: fixed;
       inset: 0;
@@ -62,7 +60,6 @@
       z-index: 1;
     }
 
-    /* App Container */
     .app {
       position: relative;
       z-index: 2;
@@ -71,6 +68,18 @@
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+
+    /* Hidden YouTube Audio Player Container */
+    #yt-player-wrap {
+      position: fixed;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+      overflow: hidden;
+      bottom: 0;
+      right: 0;
     }
 
     /* =========================================
@@ -153,7 +162,6 @@
       transform: translateY(0) scale(1);
     }
 
-    /* Typography Helpers */
     .eyebrow {
       font-size: 11px;
       letter-spacing: 0.24em;
@@ -184,7 +192,6 @@
       line-height: 1.5;
     }
 
-    /* Buttons */
     .btn-pill {
       display: inline-flex;
       align-items: center;
@@ -275,7 +282,6 @@
       animation-duration: 7s;
     }
 
-    /* Glossy vinyl sheen */
     .vinyl-disc::before {
       content: '';
       position: absolute;
@@ -323,14 +329,10 @@
       border: 1.5px solid #bfa074;
     }
 
-    .vinyl-label span {
-      position: relative;
-      z-index: 1;
-    }
+    .vinyl-label span { position: relative; z-index: 1; }
     .vinyl-label .top-line { margin-bottom: 14px; }
     .vinyl-label .bot-line { margin-top: 2px; }
 
-    /* Tonearm */
     .tonearm-wrap {
       position: absolute;
       top: 10%;
@@ -380,13 +382,8 @@
       transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    .gift-card:hover {
-      transform: translateY(-10px) scale(1.06);
-    }
-
-    .gift-card:active {
-      transform: scale(0.95);
-    }
+    .gift-card:hover { transform: translateY(-10px) scale(1.06); }
+    .gift-card:active { transform: scale(0.95); }
 
     .gift-sticker {
       width: clamp(88px, 22vw, 118px);
@@ -426,10 +423,7 @@
       transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    .gift-card.opened .check-badge {
-      opacity: 1;
-      transform: scale(1);
-    }
+    .gift-card.opened .check-badge { opacity: 1; transform: scale(1); }
 
     .opened-counter {
       font-size: 12px;
@@ -500,7 +494,6 @@
       line-height: 1;
     }
 
-    /* Lightbox Modal */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -516,10 +509,7 @@
       transition: opacity 0.3s ease, visibility 0.3s ease;
     }
 
-    .lightbox.open {
-      opacity: 1;
-      visibility: visible;
-    }
+    .lightbox.open { opacity: 1; visibility: visible; }
 
     .lightbox-card {
       background: var(--cream);
@@ -533,9 +523,7 @@
       position: relative;
     }
 
-    .lightbox.open .lightbox-card {
-      transform: scale(1);
-    }
+    .lightbox.open .lightbox-card { transform: scale(1); }
 
     .lightbox-photo {
       width: 100%;
@@ -543,6 +531,8 @@
       border-radius: 3px;
       overflow: hidden;
       margin-bottom: 14px;
+      background-size: cover;
+      background-position: center;
     }
 
     .lightbox-caption {
@@ -601,9 +591,7 @@
       z-index: 2;
     }
 
-    .album-art:hover .play-overlay {
-      transform: scale(1.08);
-    }
+    .album-art:hover .play-overlay { transform: scale(1.08); }
 
     .eq-bars {
       position: absolute;
@@ -618,9 +606,7 @@
       transition: opacity 0.3s ease;
     }
 
-    .song-card.is-playing .eq-bars {
-      opacity: 1;
-    }
+    .song-card.is-playing .eq-bars { opacity: 1; }
 
     .eq-bars span {
       width: 4px;
@@ -667,10 +653,7 @@
       transition: transform 0.2s ease, color 0.2s ease;
     }
 
-    .like-btn.liked {
-      color: #ff4d6d;
-      transform: scale(1.18);
-    }
+    .like-btn.liked { color: #ff4d6d; transform: scale(1.18); }
 
     .progress-track {
       width: 100%;
@@ -683,7 +666,7 @@
 
     .progress-fill {
       height: 100%;
-      width: 18%;
+      width: 0%;
       background: linear-gradient(90deg, #ff8fa3, var(--cream));
       border-radius: 99px;
       transition: width 0.25s linear;
@@ -717,9 +700,7 @@
       filter: drop-shadow(0 20px 36px rgba(0, 0, 0, 0.5));
     }
 
-    .envelope-btn:hover {
-      transform: translateY(-6px) scale(1.03);
-    }
+    .envelope-btn:hover { transform: translateY(-6px) scale(1.03); }
 
     .envelope-stage.opened .envelope-btn {
       opacity: 0;
@@ -803,7 +784,6 @@
       margin: 24px 0 24px;
     }
 
-    /* Cute bow sticker on top-left */
     .bow-sticker {
       position: absolute;
       top: -18px;
@@ -835,11 +815,11 @@
       align-items: center;
       justify-content: flex-end;
       padding: 14px;
+      background-size: cover;
+      background-position: center;
     }
 
-    .vf-slide.active {
-      opacity: 1;
-    }
+    .vf-slide.active { opacity: 1; }
 
     .vf-caption {
       position: relative;
@@ -862,9 +842,7 @@
       z-index: 10;
     }
 
-    .vf-flash.flash {
-      animation: cameraFlash 0.45s ease-out;
-    }
+    .vf-flash.flash { animation: cameraFlash 0.45s ease-out; }
 
     @keyframes cameraFlash {
       0% { opacity: 0.95; }
@@ -917,11 +895,7 @@
       opacity: 0.72;
     }
 
-    .mini-gift {
-      position: relative;
-      width: 52px;
-      height: 52px;
-    }
+    .mini-gift { position: relative; width: 52px; height: 52px; }
 
     .pixel-heart-wrap {
       cursor: pointer;
@@ -932,9 +906,7 @@
       transition: transform 0.2s ease;
     }
 
-    .pixel-heart-wrap:active {
-      transform: scale(0.94);
-    }
+    .pixel-heart-wrap:active { transform: scale(0.94); }
 
     .pixel-heart {
       width: 170px;
@@ -942,13 +914,9 @@
       filter: drop-shadow(0 0 18px rgba(255, 77, 109, 0.35));
     }
 
-    .pixel-heart rect {
-      transition: fill 0.18s ease, opacity 0.18s ease;
-    }
+    .pixel-heart rect { transition: fill 0.18s ease, opacity 0.18s ease; }
 
-    .pixel-heart.pulse {
-      animation: heartPulse 1.4s ease-in-out infinite;
-    }
+    .pixel-heart.pulse { animation: heartPulse 1.4s ease-in-out infinite; }
 
     @keyframes heartPulse {
       0%, 100% { transform: scale(1); filter: drop-shadow(0 0 18px rgba(255, 77, 109, 0.45)); }
@@ -985,9 +953,7 @@
       transform-style: preserve-3d;
     }
 
-    .wish-card.flipped .wish-inner {
-      transform: rotateY(180deg);
-    }
+    .wish-card.flipped .wish-inner { transform: rotateY(180deg); }
 
     .wish-face {
       position: absolute;
@@ -1036,9 +1002,13 @@
 </head>
 <body>
 
-  <!-- Floating Sparkle Particles Canvas -->
   <canvas id="particles"></canvas>
   <div class="vignette"></div>
+
+  <!-- Hidden YouTube Player for "Maula Mere Maula" -->
+  <div id="yt-player-wrap">
+    <div id="yt-player"></div>
+  </div>
 
   <!-- Top Navigation Bar -->
   <nav class="top-nav">
@@ -1048,7 +1018,7 @@
       </svg>
     </button>
 
-    <button id="musicBtn" class="nav-btn" aria-label="Toggle ambient chime">
+    <button id="musicBtn" class="nav-btn" aria-label="Toggle Maula Mere Maula">
       <svg id="musicIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M9 18V5l12-2v13"/>
         <circle cx="6" cy="18" r="3"/>
@@ -1064,7 +1034,6 @@
          ===================================== -->
     <section id="screen-1" class="screen active">
       <div class="vinyl-stage" id="vinylStage">
-        <!-- Curved SVG Text Top & Bottom -->
         <svg class="curved-text-svg" viewBox="0 0 400 400">
           <defs>
             <path id="topArc" d="M 65,190 A 135,135 0 0,1 335,190" />
@@ -1074,19 +1043,17 @@
             <textPath href="#topArc" startOffset="50%" text-anchor="middle">our 2026 recap</textPath>
           </text>
           <text fill="rgba(247,239,226,0.82)" font-family="Caveat, cursive" font-size="24" letter-spacing="0.5">
-            <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">these memories make me smile</textPath>
+            <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">for himanshi, from gourav</textPath>
           </text>
         </svg>
 
-        <!-- Spinning Vinyl -->
         <div class="vinyl-disc">
           <div class="vinyl-label">
             <span class="top-line">from 2026</span>
-            <span class="bot-line">to you</span>
+            <span class="bot-line">to himanshi</span>
           </div>
         </div>
 
-        <!-- Realistic Silver Tonearm SVG -->
         <div class="tonearm-wrap">
           <svg viewBox="0 0 120 220" width="100%" height="100%">
             <defs>
@@ -1096,12 +1063,9 @@
                 <stop offset="100%" stop-color="#e4e4e7"/>
               </linearGradient>
             </defs>
-            <!-- Pivot Base -->
             <circle cx="86" cy="30" r="22" fill="#2b2628" stroke="#6f6a6d" stroke-width="2"/>
             <circle cx="86" cy="30" r="10" fill="url(#metal)"/>
-            <!-- Arm Tube -->
             <path d="M84 36 L66 168 L52 192" stroke="url(#metal)" stroke-width="7" stroke-linecap="round" fill="none"/>
-            <!-- Cartridge Head -->
             <rect x="38" y="182" width="22" height="30" rx="4" transform="rotate(28 49 197)" fill="#1d181a" stroke="#9e9ea3" stroke-width="1.5"/>
           </svg>
         </div>
@@ -1118,7 +1082,6 @@
       <h1 class="heading">Pick a <em>surprise</em></h1>
 
       <div class="gifts-row">
-        <!-- Gift 1: Retro Camera -->
         <button class="gift-card" data-gift="memories" onclick="openGift('memories', 3)">
           <span class="check-badge">✓</span>
           <svg class="gift-sticker" viewBox="0 0 120 120">
@@ -1132,7 +1095,6 @@
           <span class="gift-label">the memories</span>
         </button>
 
-        <!-- Gift 2: Cassette Tape -->
         <button class="gift-card" data-gift="song" onclick="openGift('song', 4)">
           <span class="check-badge">✓</span>
           <svg class="gift-sticker" viewBox="0 0 120 120">
@@ -1145,7 +1107,6 @@
           <span class="gift-label">our song</span>
         </button>
 
-        <!-- Gift 3: Sealed Envelope -->
         <button class="gift-card" data-gift="letter" onclick="openGift('letter', 5)">
           <span class="check-badge">✓</span>
           <svg class="gift-sticker" viewBox="0 0 120 120">
@@ -1154,7 +1115,7 @@
             <circle cx="60" cy="64" r="10" fill="#b92440" stroke="#2b1418" stroke-width="2"/>
             <path d="M60 68 C56 64 55 61 58 60 C59 59.5 60 60.5 60 61 C60 60.5 61 59.5 62 60 C65 61 64 64 60 68 Z" fill="#fff"/>
           </svg>
-          <span class="gift-label">a message for you</span>
+          <span class="gift-label">a message for himanshi</span>
         </button>
       </div>
 
@@ -1170,35 +1131,24 @@
       <h1 class="heading">Our most <em>precious</em> moments</h1>
 
       <div class="polaroid-collage">
-        <!-- Polaroid 1 -->
-        <div class="polaroid" onclick="openLightbox('Our first date', 'Coffee turned into three hours of laughing.', 'linear-gradient(135deg,#ff9a9e,#6d1023)')">
+        <!-- Paste direct image URLs (e.g. https://i.ibb.co/.../photo.jpg) in src="" -->
+        <div class="polaroid" onclick="openLightbox('Our first date', 'Coffee turned into three hours of laughing.', 'linear-gradient(135deg,#ff9a9e,#6d1023)', 'YOUR_DIRECT_IMAGE_URL_1')">
           <div class="polaroid-photo" style="background:linear-gradient(135deg,#ff9a9e,#6d1023);">
-            <!-- Replace SVG below with <img src='YOUR_PHOTO_URL' alt='Our first date'> -->
-            <svg width="70" height="70" viewBox="0 0 64 64" fill="none">
-              <circle cx="32" cy="24" r="12" fill="#ffe5ec" opacity="0.9"/>
-              <path d="M12 52c4-12 36-12 40 0" fill="#ffe5ec" opacity="0.75"/>
-            </svg>
+            <img src="YOUR_DIRECT_IMAGE_URL_1" alt="Our first date" onerror="this.style.display='none'">
           </div>
           <div class="polaroid-caption">Our first date</div>
         </div>
 
-        <!-- Polaroid 2 -->
-        <div class="polaroid" onclick="openLightbox('The first kiss', 'Right when the streetlights flickered on.', 'linear-gradient(135deg,#f6d365,#8b162d)')">
+        <div class="polaroid" onclick="openLightbox('The first kiss', 'Right when the streetlights flickered on.', 'linear-gradient(135deg,#f6d365,#8b162d)', 'YOUR_DIRECT_IMAGE_URL_2')">
           <div class="polaroid-photo" style="background:linear-gradient(135deg,#f6d365,#8b162d);">
-            <svg width="70" height="70" viewBox="0 0 64 64" fill="none">
-              <path d="M32 52S12 38 12 24a10 10 0 0 1 20 0 10 10 0 0 1 20 0c0 14-20 28-20 28z" fill="#fff3e0" opacity="0.9"/>
-            </svg>
+            <img src="YOUR_DIRECT_IMAGE_URL_2" alt="The first kiss" onerror="this.style.display='none'">
           </div>
           <div class="polaroid-caption">The first kiss</div>
         </div>
 
-        <!-- Polaroid 3 -->
-        <div class="polaroid" onclick="openLightbox('Lazy Sunday, just us', 'Rain outside, warm mugs, nowhere else to be.', 'linear-gradient(135deg,#a18cd1,#4e0d1a)')">
+        <div class="polaroid" onclick="openLightbox('Lazy Sunday, just us', 'Rain outside, warm mugs, nowhere else to be.', 'linear-gradient(135deg,#a18cd1,#4e0d1a)', 'YOUR_DIRECT_IMAGE_URL_3')">
           <div class="polaroid-photo" style="background:linear-gradient(135deg,#a18cd1,#4e0d1a);">
-            <svg width="70" height="70" viewBox="0 0 64 64" fill="none">
-              <rect x="14" y="24" width="30" height="24" rx="6" fill="#fff" opacity="0.9"/>
-              <path d="M44 28h4a6 6 0 0 1 0 12h-4" stroke="#fff" stroke-width="4" opacity="0.9"/>
-            </svg>
+            <img src="YOUR_DIRECT_IMAGE_URL_3" alt="Lazy Sunday, just us" onerror="this.style.display='none'">
           </div>
           <div class="polaroid-caption">Lazy Sunday, just us</div>
         </div>
@@ -1230,8 +1180,8 @@
 
         <div class="song-meta">
           <div>
-            <div class="song-title">Ranjha</div>
-            <div class="song-artist">B Praak, Jasleen Royal</div>
+            <div class="song-title">Maula Mere Maula</div>
+            <div class="song-artist">Roop Kumar Rathod • Anwar (2007)</div>
           </div>
           <button class="like-btn" id="likeBtn" aria-label="Like song">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -1244,8 +1194,8 @@
           <div class="progress-fill" id="progressFill"></div>
         </div>
         <div class="progress-times">
-          <span id="timeNow">0:42</span>
-          <span>3:48</span>
+          <span id="timeNow">0:00</span>
+          <span id="timeTotal">4:48</span>
         </div>
       </div>
 
@@ -1266,7 +1216,7 @@
             <path d="M8 14 L140 106 L272 14" fill="#efe2cc" stroke="#d9c6aa" stroke-width="2"/>
             <circle cx="140" cy="96" r="20" fill="#8b162d" stroke="#5e0d1d" stroke-width="2"/>
             <path d="M140 103 C133 96 131 90 136 88 C138 87 140 89 140 90 C140 89 142 87 144 88 C149 90 147 96 140 103 Z" fill="#fff"/>
-            <text x="140" y="150" text-anchor="middle" font-family="Caveat, cursive" font-size="22" fill="#5e2a34">From the Heart</text>
+            <text x="140" y="150" text-anchor="middle" font-family="Caveat, cursive" font-size="22" fill="#5e2a34">For Himanshi</text>
           </svg>
         </button>
 
@@ -1275,9 +1225,9 @@
             <span>From the Heart</span>
             <span style="font-size:14px;opacity:.6;">2026</span>
           </div>
-          <div class="letter-to">TO YOU</div>
+          <div class="letter-to">TO HIMANSHI</div>
           <div class="letter-body" id="letterBody"></div>
-          <div class="letter-sign">FROM ME</div>
+          <div class="letter-sign">FROM GOURAV</div>
         </div>
       </div>
 
@@ -1292,7 +1242,6 @@
       <h1 class="heading">Moments I never want to <em>forget</em></h1>
 
       <div class="camera-shell">
-        <!-- Cute Bow Sticker -->
         <svg class="bow-sticker" viewBox="0 0 80 60">
           <path d="M40 30 C25 10 6 12 10 30 C12 44 26 42 40 30 Z" fill="#f7efe2" stroke="#2b1418" stroke-width="2.5"/>
           <path d="M40 30 C55 10 74 12 70 30 C68 44 54 42 40 30 Z" fill="#f7efe2" stroke="#2b1418" stroke-width="2.5"/>
@@ -1301,13 +1250,13 @@
 
         <div class="viewfinder" id="viewfinder">
           <div class="vf-flash" id="vfFlash"></div>
-          <div class="vf-slide active" style="background:linear-gradient(160deg,#ff8fa3,#4e0d1a);">
+          <div class="vf-slide active" style="background-image:url('YOUR_DIRECT_IMAGE_URL_1'), linear-gradient(160deg,#ff8fa3,#4e0d1a);">
             <span class="vf-caption">Sunset drives &amp; loud playlists</span>
           </div>
-          <div class="vf-slide" style="background:linear-gradient(160deg,#e6c68b,#6d1023);">
+          <div class="vf-slide" style="background-image:url('YOUR_DIRECT_IMAGE_URL_2'), linear-gradient(160deg,#e6c68b,#6d1023);">
             <span class="vf-caption">Laughing until our stomachs hurt</span>
           </div>
-          <div class="vf-slide" style="background:linear-gradient(160deg,#b5838d,#2b060d);">
+          <div class="vf-slide" style="background-image:url('YOUR_DIRECT_IMAGE_URL_3'), linear-gradient(160deg,#b5838d,#2b060d);">
             <span class="vf-caption">Every quiet second with you</span>
           </div>
         </div>
@@ -1367,7 +1316,7 @@
     <section id="screen-9" class="screen">
       <div class="eyebrow">LOOKING AHEAD</div>
       <h1 class="heading">Here's to <em>2027</em></h1>
-      <p class="subtext">My wishes for us</p>
+      <p class="subtext">My wishes for us, Himanshi</p>
 
       <div class="wishes-grid">
         <button class="wish-card" onclick="this.classList.toggle('flipped')">
@@ -1427,7 +1376,90 @@
     </div>
   </div>
 
+  <!-- YouTube IFrame API -->
+  <script src="https://www.youtube.com/iframe_api"></script>
   <script>
+    /* =========================================
+       YOUTUBE AUDIO PLAYER ("Maula Mere Maula")
+       ========================================= */
+    let ytPlayer = null;
+    let ytReady = false;
+    let songPlaying = false;
+    let songInterval = null;
+    const SONG_DURATION = 288; // 4:48
+
+    function onYouTubeIframeAPIReady() {
+      ytPlayer = new YT.Player('yt-player', {
+        height: '1',
+        width: '1',
+        videoId: 'l5sgIqzlPXc',
+        playerVars: {
+          autoplay: 0,
+          controls: 0,
+          loop: 1,
+          playlist: 'l5sgIqzlPXc'
+        },
+        events: {
+          onReady: () => { ytReady = true; },
+          onStateChange: (e) => {
+            if (e.data === YT.PlayerState.PLAYING) {
+              setPlayingUI(true);
+            } else if (e.data === YT.PlayerState.PAUSED || e.data === YT.PlayerState.ENDED) {
+              setPlayingUI(false);
+            }
+          }
+        }
+      });
+    }
+
+    const songCard = document.getElementById('songCard');
+    const playIcon = document.getElementById('playIcon');
+    const progressFill = document.getElementById('progressFill');
+    const timeNow = document.getElementById('timeNow');
+    const musicBtn = document.getElementById('musicBtn');
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    }
+
+    function setPlayingUI(isPlaying) {
+      songPlaying = isPlaying;
+      songCard.classList.toggle('is-playing', isPlaying);
+      musicBtn.classList.toggle('playing', isPlaying);
+      playIcon.innerHTML = isPlaying
+        ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>'
+        : '<path d="M8 5v14l11-7z"/>';
+
+      clearInterval(songInterval);
+      if (isPlaying) {
+        songInterval = setInterval(() => {
+          if (ytReady && ytPlayer && typeof ytPlayer.getCurrentTime === 'function') {
+            const cur = ytPlayer.getCurrentTime() || 0;
+            const dur = ytPlayer.getDuration() || SONG_DURATION;
+            progressFill.style.width = `${Math.min(100, (cur / dur) * 100)}%`;
+            timeNow.textContent = formatTime(cur);
+          }
+        }, 500);
+      }
+    }
+
+    function toggleSong() {
+      if (!ytReady || !ytPlayer) return;
+      if (songPlaying) {
+        ytPlayer.pauseVideo();
+      } else {
+        ytPlayer.playVideo();
+      }
+    }
+
+    document.getElementById('playToggle').addEventListener('click', toggleSong);
+    musicBtn.addEventListener('click', toggleSong);
+
+    document.getElementById('likeBtn').addEventListener('click', function () {
+      this.classList.toggle('liked');
+    });
+
     /* =========================================
        STATE & NAVIGATION
        ========================================= */
@@ -1443,7 +1475,6 @@
       document.getElementById(`screen-${num}`).classList.add('active');
       currentScreen = num;
 
-      // Show back button after landing screen
       const backBtn = document.getElementById('backBtn');
       if (currentScreen === 1) backBtn.classList.add('hidden');
       else backBtn.classList.remove('hidden');
@@ -1471,19 +1502,20 @@
       if (card) card.classList.add('opened');
 
       document.getElementById('openedCounter').textContent = `${openedGifts.size} of 3 opened`;
-
       if (openedGifts.size === 3) {
         document.getElementById('continueAllBtn').style.display = 'inline-flex';
       }
-
       goToScreen(screenNum);
     }
 
     /* =========================================
        POLAROID LIGHTBOX
        ========================================= */
-    function openLightbox(caption, note, bg) {
-      document.getElementById('lbPhoto').style.background = bg;
+    function openLightbox(caption, note, bg, imgUrl) {
+      const lbPhoto = document.getElementById('lbPhoto');
+      lbPhoto.style.backgroundImage = imgUrl && !imgUrl.startsWith('YOUR_DIRECT')
+        ? `url('${imgUrl}'), ${bg}`
+        : bg;
       document.getElementById('lbCaption').textContent = caption;
       document.getElementById('lbNote').textContent = note;
       document.getElementById('lightbox').classList.add('open');
@@ -1494,44 +1526,9 @@
     }
 
     /* =========================================
-       SONG PLAYER (FAKE PROGRESS + EQ)
-       ========================================= */
-    let songPlaying = false;
-    let songInterval = null;
-    let songPct = 18;
-
-    const songCard = document.getElementById('songCard');
-    const playIcon = document.getElementById('playIcon');
-    const progressFill = document.getElementById('progressFill');
-    const timeNow = document.getElementById('timeNow');
-
-    document.getElementById('playToggle').addEventListener('click', () => {
-      songPlaying = !songPlaying;
-      songCard.classList.toggle('is-playing', songPlaying);
-      playIcon.innerHTML = songPlaying
-        ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>'
-        : '<path d="M8 5v14l11-7z"/>';
-
-      if (songPlaying) {
-        songInterval = setInterval(() => {
-          songPct = (songPct + 0.6) % 100;
-          progressFill.style.width = songPct + '%';
-          const sec = Math.floor((songPct / 100) * 228);
-          timeNow.textContent = `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
-        }, 250);
-      } else {
-        clearInterval(songInterval);
-      }
-    });
-
-    document.getElementById('likeBtn').addEventListener('click', function () {
-      this.classList.toggle('liked');
-    });
-
-    /* =========================================
        ENVELOPE & TYPEWRITER LETTER
        ========================================= */
-    const letterText = "Thank you for every 2 a.m. call, every 'reached?' text and every 'Did you eat?' after a long week. 2026 was the year I fell even harder, and it was all you. If 2027 is even half as good, I'm the luckiest person I know.";
+    const letterText = "Himanshi, thank you for every 2 a.m. call, every 'reached?' text, and every 'Did you eat?' after a long week. 2026 was the year I fell even harder, and it was all you. If 2027 is even half as good, I'm the luckiest person I know.";
     let typedOnce = false;
 
     document.getElementById('openEnvelopeBtn').addEventListener('click', () => {
@@ -1645,43 +1642,6 @@
       historyStack.length = 0;
       goToScreen(1, false);
     }
-
-    /* =========================================
-       SUBTLE WEB AUDIO AMBIENT CHIME TOGGLE
-       ========================================= */
-    let audioCtx = null;
-    let chimeLoop = null;
-    const musicBtn = document.getElementById('musicBtn');
-
-    function playSoftNote(freq) {
-      if (!audioCtx) return;
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = 'sine';
-      osc.frequency.value = freq;
-      gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.04, audioCtx.currentTime + 0.1);
-      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.8);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start();
-      osc.stop(audioCtx.currentTime + 1.9);
-    }
-
-    musicBtn.addEventListener('click', () => {
-      if (!chimeLoop) {
-        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        const notes = [261.63, 329.63, 392.0, 493.88];
-        let n = 0;
-        playSoftNote(notes[n++ % notes.length]);
-        chimeLoop = setInterval(() => playSoftNote(notes[n++ % notes.length]), 2200);
-        musicBtn.classList.add('playing');
-      } else {
-        clearInterval(chimeLoop);
-        chimeLoop = null;
-        musicBtn.classList.remove('playing');
-      }
-    });
 
     /* =========================================
        FLOATING SPARKLE PARTICLES
